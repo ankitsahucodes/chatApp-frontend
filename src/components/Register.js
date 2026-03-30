@@ -8,7 +8,7 @@ const Register = ({ setUser }) => {
 
   const handleRegister = async () => {
     try {
-      const { data } = await axios.post("http://localhost:5001/auth/register", {
+      const { data } = await axios.post("https://chatapp-backend-bk4h.onrender.com/auth/register", {
         username,
         password,
       });
